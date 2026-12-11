@@ -160,11 +160,12 @@ Google Gemini AI generates a personalized explanation for each recommended match
 
 ---
 
-## 👨‍💻 Author
+## 👥 Contributors
 
-**Shreyanshu Pratik**
-
-GitHub: https://github.com/pratikshreyanshu
+- **Rahul Kumar** — GitHub: https://github.com/CodexRahul07
+- **Shreyanshu Pratik** — GitHub: https://github.com/pratikshreyanshu
+- **Vineet Kashyap**
+- **Akash Kumar**
 
 ---
 
